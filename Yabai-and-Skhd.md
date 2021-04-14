@@ -1,8 +1,8 @@
 # Yabai-SKHD-Config
 My personal Yabai and SKHD config files.
-![clean desktop](https://github.com/SxC97/Yabai-SKHD-Config/blob/main/images/Screen%20Shot%202021-04-14%20at%20T02.56.39.png)
-![in-use desktop](https://github.com/SxC97/Yabai-SKHD-Config/blob/main/images/Screen%20Shot%202021-04-14%20at%20T03.33.21.png)
-*Note: Wallpaper avaliable [here](https://github.com/SxC97/Yabai-SKHD-Config/blob/main/images/Big-Nord.png)!*
+![clean desktop](https://github.com/SxC97/My-MacOS/blob/main/images/Screen%20Shot%202021-04-14%20at%20T04.33.05.png)
+![in-use desktop](https://github.com/SxC97/My-MacOS/blob/main/images/Screen%20Shot%202021-04-14%20at%20T03.33.21.png)
+*Note: Wallpaper avaliable [here](https://github.com/SxC97/My-MacOS/tree/main/Wallpapers)!*
 # Installation
 Download all files and drag into home folder.
 
@@ -141,7 +141,7 @@ NOTE: if you want the focus spaces shortcut to work in mission control you need 
 NOTE: The create new terminal action only works with iTerm2
 
 # MenuHammer Integration
-![menuhammer](https://github.com/SxC97/Yabai-SKHD-Config/blob/main/images/Screen%20Shot%202021-04-14%20at%20T02.57.29.png)
+![menuhammer](https://github.com/SxC97/My-MacOS/blob/main/images/Screen%20Shot%202021-04-14%20at%20T02.57.29.png)
 [MenuHammer](https://github.com/FryJay/MenuHammer) is a *fantastic* [Hammerspoon](https://github.com/Hammerspoon/hammerspoon) plugin that allows the user to specify menu's to show based on keyboard shortcuts. I have integrated this with yabai to create a "shortcut cheetsheet" commonly found on other tiling window managers on linux. My very opinionated version of this spoon is avaliable in the .hammerspoon directory. 
 
 By default, the actions in MenuHammer send keyboard shortcuts, not yabai actions. This makes it a little slower to execute actions directly from the menu. The intended use case is to use MenuHammer to simply lookup a relavant shortcut. This means that any changes applied to the .skhdrc file do not need to be copied here, unless you are changing the shortcut for a given action.
